@@ -8,7 +8,7 @@ Punctuation must be correct, start with a capital letter, end with a full-stop e
  
  
 Example
-'''java
+‘‘‘java
 public static String sha256(String input) {
         try {
             MessageDigest mDigest = MessageDigest.getInstance("SHA-256");
@@ -24,4 +24,4 @@ public static String sha256(String input) {
             return (e.toString());
         }
     }
-'''
+‘‘‘
